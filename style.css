@@ -1,0 +1,314 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: lightgray;
+    overflow-x: hidden;
+}
+.ul-navbar {
+    display: flex;
+    height: 60px;
+}
+
+.li-navbar {
+    list-style-type: none;
+    padding: 10px;
+    margin: 3px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.a-navbar {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.li-navbar,
+.a-navbar:hover {
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+
+.content {
+    margin: 20px 40px 40px 40px;
+    display: flex;
+    font-size: 30px;
+    font-weight: 600;
+
+    h3 {
+        margin-bottom: 10px;
+        font-style: Times New Roman;
+    }
+
+    color: rgba(0, 0, 0, 0.822);
+    gap:20px;
+    display: flex;
+    height: 80vh;
+}
+
+.page-belajar .content .text {
+    flex: 1;
+}
+
+.img-wrap {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+@media (max-width:640px) {
+    .page-belajar .content {
+        flex-direction: column-reverse;
+    }
+    .page-belajar .content .img-wrap {
+        width: 100%;
+    }
+}
+
+.img-home {
+    width: 700px;
+    height: 400px;
+    margin-left: auto;
+    margin-right: 20px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    -webkit-box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    -moz-box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.img-home:hover {
+    transform: scale(1.03);
+    transition: transform 0.3s ease-in-out;
+}
+
+.welcome {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-style: italic;
+}
+
+.footer {
+    height: 5vh;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.h1-content {
+    font-size: 30px;
+    color: white;
+}
+
+
+/* About Page Styles */
+.about-main {
+    padding: 30px 20px;
+    /* max-width: 1000px; */
+    margin: 0 auto;
+    border-radius: 50px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    box-shadow: 11px 6px 16px 0px rgba(0, 0, 0, 0.74);
+    -webkit-box-shadow: 11px 6px 16px 0px rgba(0, 0, 0, 0.74);
+    -moz-box-shadow: 11px 6px 16px 0px rgba(0, 0, 0, 0.74);
+    flex-wrap: wrap;
+}
+
+.penjelasan {
+    text-align: center;
+    margin-bottom: 30px;
+    color: rgb(0, 0, 0);
+}
+
+.typing {
+    font-family: 'Times New Roman', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: .15em solid rgba(255, 255, 255, 0.85);
+    width: 30ch;
+    margin: 0 auto;
+    animation: typing 2.6s steps(30, end) 0.4s forwards, blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+    from {width: 0;}
+    to {width: 30ch;}
+}
+
+@keyframes blink-caret {
+    50% {border-color: transparent;}
+}
+
+.judul-profile {
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.profile {
+    border-radius: 100px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.img-content {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20%;
+    border: 5px solid white;
+}
+
+.img-content:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.caption-foto {
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+.profile-info {
+    margin-top: 50px;
+    margin-left: 30px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.soft-skills {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.skills {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.skills li {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 6px 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    list-style-type: none;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    -webkit-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    -moz-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+.skills li:hover {
+    background-color: rgb(27, 27, 27);
+    color: white;
+}
+
+.contact-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: 1px solid rgb(0, 0, 0);
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    list-style-type: none;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: 600;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    -webkit-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    -moz-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+.contact-link:hover {
+    background-color: rgb(5, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+@media (max-width: 640) {
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-info {
+        order: 2;
+    }
+
+    .profile-figure {
+        order: 1;
+        margin-bottom: 16px;
+    }
+
+    .about-footer {
+        font-size: 14px;
+    }
+}
+
+.pengalaman {
+    margin-top: 30px;
+    margin-left: 30px;
+    color: rgb(0, 0, 0);
+}
+
+.experience {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.experience li {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 6px 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    list-style-type: none;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    -webkit-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    -moz-box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+.experience li:hover {
+    background-color: rgb(27, 27, 27);
+    color: white;
+}
+
+.link-github {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
