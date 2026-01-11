@@ -1,42 +1,71 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Me</title>
     <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-    <div class="container">
+    <div class ="container">
         <!-- Navigasi Bar -->
-        <div class="navbar">
+        <nav class="navbar">
             <ul class="ul-navbar">
                 <li class="li-navbar">
                     <a href="belajar.html" class="a-navbar">Home</a>
                 </li>
                 <li class="li-navbar">
-                    <a href="about.html" class="a-navbar">About Me</a>
+                    <a href="belajar.html#about-main" class="a-navbar">About Me</a>
                 </li>
                 <li class="li-navbar">
-                    <a href="contact.html" class="a-navbar">Contact Me</a>
+                    <a href="#" class="a-navbar">Contact Me</a>
                 </li>
             </ul>
-        </div>
+        </nav>
 
-        <!-- Content 1 -->
-        <div class="content">
-            <a href="https://github.com/ws-lose" class="linkgambar">
-                <img src="WhatsApp Image 2025-12-16 at 17.08.20.jpeg" alt="foto bareng" 
-                class="img-content">
-                <p>Hubungi kami !!!</p>
-            </a>
-        </div>
+        <main class="contact-main">
+            <!-- Content Contact Me -->
+        <div class="content-contact">
+                <h2>Hubungi Saya</h2>
+            <p>Jika ada saran atau pertanyaan, silakan hubungi saya :</p>
+            <ul class="contact-methods">
+                <li>Email:
+                    <a href="mailto:walangsangit5632@gmail.com">Email Saya</a>
+                </li>
+                <li>No Telp: 0857-8453-3942</li>
+                <li>Alamat : Ds.Semare, Kec.Berbek, Kab.Nganjuk</li>
+            </ul>
+            
+            <!-- Form untuk mengirim pesan -->
+            <form id="contact-form" class="inputan-pesan" action="#" method="post" novalidate>
+            
+            <h3>Kirim Pesan</h3>
+            <div class="baris-pesan">
+            <label for="nama">Nama:</label>
+            <input id="nama" name="nama" type="text" placeholder="Masukkan Nama Anda" required minlength="1"/>
+            <small class="pesan-error">Nama tidak boleh kosong</small>
+            </div>
 
-        <!-- Footer -->
-        <div class="footer">
-            <h1 class="h1-content">Web pertama saya</h1>
+            <div class="baris-pesan">
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="email" required placeholder="nama@gmail.com"/>
+            <small class="pesan-error">Email tidak valid</small>
+            </div>
+            
+            <div class="baris-pesan">
+            <label for="pesan">Pesan:</label>
+            <textarea id="pesan" name="pesan" rows="5" required minlength="10" placeholder="Tulis pesan Anda di sini..."></textarea>
+            <small class="pesan-error">Pesan minimal 10 karakter</small>
+            </div>
+
+            <button type="submit" class="btn">Kirim</button>
+            </form>
         </div>
+        </main>
+        <script src="data.js"></script>
     </div>
 </body>
-
+<footer class="footer">
+            <a href="https://github.com/ws-lose" class="link-github">© 2026 Mohamad Zainal Arifin — GitHub</a>
+        </footer>
 </html>
